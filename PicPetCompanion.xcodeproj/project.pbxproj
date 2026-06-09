@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04B35208428D7FDC034427BA /* PicPetCompanionLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 15DFFECA70B999CBFFCFC125 /* PicPetCompanionLiveActivity.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		6723165E043F130AC1AF0D23 /* PicPetCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83258439774387FF8D226990 /* PicPetCompanionApp.swift */; };
+		7C490BFC3B3F90D74048A61D /* PetEventEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73027ED14BAA85EE213CB0E /* PetEventEngine.swift */; };
+		82995581246E9676907650FC /* FeedingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53392D20708597E9CDDDAF71 /* FeedingAttributes.swift */; };
+		9FC388D8F171436F7528B270 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B677033B237EB8A36969EB /* RootView.swift */; };
+		DA7EF2A2FBFFCE6D96F270BE /* FeedingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53392D20708597E9CDDDAF71 /* FeedingAttributes.swift */; };
+		F37A702E5FDC66702BA56232 /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266D231E8121A2D0F4B37C8E /* Pet.swift */; };
+		F6D59D76F43708073A9696F0 /* PicPetWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCC8B3651D78BAFE37D26D62 /* PicPetWidgetBundle.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA6127CE87DE1B1051A6C9F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 574490431F5EDCB917603DCF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ACE67966A665EB5532E2F0DD;
+			remoteInfo = PicPetCompanionLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4A31D96A3DABE6BA75B2930D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				04B35208428D7FDC034427BA /* PicPetCompanionLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		15DFFECA70B999CBFFCFC125 /* PicPetCompanionLiveActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PicPetCompanionLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		266D231E8121A2D0F4B37C8E /* Pet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+		3CB6F80ED53038EF69CBE748 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		53392D20708597E9CDDDAF71 /* FeedingAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedingAttributes.swift; sourceTree = "<group>"; };
+		83258439774387FF8D226990 /* PicPetCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PicPetCompanionApp.swift; sourceTree = "<group>"; };
+		85E6ACE35863D4E7FE0F2E9C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A6B677033B237EB8A36969EB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A73027ED14BAA85EE213CB0E /* PetEventEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetEventEngine.swift; sourceTree = "<group>"; };
+		BC790C3ABEA3E491DC4A7009 /* PicPetCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PicPetCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCC8B3651D78BAFE37D26D62 /* PicPetWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PicPetWidgetBundle.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00153EA1FAEFF44F79AC514A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A6B677033B237EB8A36969EB /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0B6ABD984197B2021A028A3D /* Push */ = {
+			isa = PBXGroup;
+			children = (
+				A73027ED14BAA85EE213CB0E /* PetEventEngine.swift */,
+			);
+			path = Push;
+			sourceTree = "<group>";
+		};
+		4835946CD0853CF6C2CDD47A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC790C3ABEA3E491DC4A7009 /* PicPetCompanion.app */,
+				15DFFECA70B999CBFFCFC125 /* PicPetCompanionLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4CFEB8B406C92091690415AD /* PicPetCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				85E6ACE35863D4E7FE0F2E9C /* Info.plist */,
+				83258439774387FF8D226990 /* PicPetCompanionApp.swift */,
+				E4C2B0CC4DEC3BC15D1ABEEF /* Models */,
+				0B6ABD984197B2021A028A3D /* Push */,
+				00153EA1FAEFF44F79AC514A /* Views */,
+			);
+			path = PicPetCompanion;
+			sourceTree = "<group>";
+		};
+		649E9387C9CA25028D545109 /* PicPetCompanionLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				53392D20708597E9CDDDAF71 /* FeedingAttributes.swift */,
+				3CB6F80ED53038EF69CBE748 /* Info.plist */,
+				DCC8B3651D78BAFE37D26D62 /* PicPetWidgetBundle.swift */,
+			);
+			path = PicPetCompanionLiveActivity;
+			sourceTree = "<group>";
+		};
+		AD294144767178A5CA5ACFA3 = {
+			isa = PBXGroup;
+			children = (
+				4CFEB8B406C92091690415AD /* PicPetCompanion */,
+				649E9387C9CA25028D545109 /* PicPetCompanionLiveActivity */,
+				4835946CD0853CF6C2CDD47A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E4C2B0CC4DEC3BC15D1ABEEF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				266D231E8121A2D0F4B37C8E /* Pet.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ACE67966A665EB5532E2F0DD /* PicPetCompanionLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 50BDD5C0F60459F9FD90F9CD /* Build configuration list for PBXNativeTarget "PicPetCompanionLiveActivity" */;
+			buildPhases = (
+				EDD2909B00A566DFDBFFCC66 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PicPetCompanionLiveActivity;
+			packageProductDependencies = (
+			);
+			productName = PicPetCompanionLiveActivity;
+			productReference = 15DFFECA70B999CBFFCFC125 /* PicPetCompanionLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DE9D849395FA666011D40769 /* PicPetCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71B886FDC278F5E70AF4CD0D /* Build configuration list for PBXNativeTarget "PicPetCompanion" */;
+			buildPhases = (
+				41F6BB950F49FEC70CBAAE5B /* Sources */,
+				4A31D96A3DABE6BA75B2930D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				689A634D84C898704D66B2D8 /* PBXTargetDependency */,
+			);
+			name = PicPetCompanion;
+			packageProductDependencies = (
+			);
+			productName = PicPetCompanion;
+			productReference = BC790C3ABEA3E491DC4A7009 /* PicPetCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		574490431F5EDCB917603DCF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					ACE67966A665EB5532E2F0DD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					DE9D849395FA666011D40769 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 35E04031A80C1BB26A2B1338 /* Build configuration list for PBXProject "PicPetCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AD294144767178A5CA5ACFA3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE9D849395FA666011D40769 /* PicPetCompanion */,
+				ACE67966A665EB5532E2F0DD /* PicPetCompanionLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		41F6BB950F49FEC70CBAAE5B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA7EF2A2FBFFCE6D96F270BE /* FeedingAttributes.swift in Sources */,
+				F37A702E5FDC66702BA56232 /* Pet.swift in Sources */,
+				7C490BFC3B3F90D74048A61D /* PetEventEngine.swift in Sources */,
+				6723165E043F130AC1AF0D23 /* PicPetCompanionApp.swift in Sources */,
+				9FC388D8F171436F7528B270 /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDD2909B00A566DFDBFFCC66 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82995581246E9676907650FC /* FeedingAttributes.swift in Sources */,
+				F6D59D76F43708073A9696F0 /* PicPetWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		689A634D84C898704D66B2D8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ACE67966A665EB5532E2F0DD /* PicPetCompanionLiveActivity */;
+			targetProxy = AA6127CE87DE1B1051A6C9F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05344ED28AEFB0458C3F2357 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = PicPetCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.picpetcompanion.PicPetCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5053E6B8822F0371DA58BFAA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		50BE80B5EBE622A88026275D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = PicPetCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.picpetcompanion.PicPetCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		65E840D5192928411DA525D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = PicPetCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.picpetcompanion.PicPetCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A816A8CF0607602752841F69 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		C68EBD59ABAE81340A22C976 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = PicPetCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.picpetcompanion.PicPetCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		35E04031A80C1BB26A2B1338 /* Build configuration list for PBXProject "PicPetCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5053E6B8822F0371DA58BFAA /* Debug */,
+				A816A8CF0607602752841F69 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		50BDD5C0F60459F9FD90F9CD /* Build configuration list for PBXNativeTarget "PicPetCompanionLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50BE80B5EBE622A88026275D /* Debug */,
+				C68EBD59ABAE81340A22C976 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		71B886FDC278F5E70AF4CD0D /* Build configuration list for PBXNativeTarget "PicPetCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65E840D5192928411DA525D5 /* Debug */,
+				05344ED28AEFB0458C3F2357 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 574490431F5EDCB917603DCF /* Project object */;
+}
