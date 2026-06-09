@@ -28,6 +28,10 @@ final class PetEventEngine {
     private(set) var group: PetGroup = .demo
     private(set) var feedLog: [FeedEvent] = FeedEvent.demoLog
     private(set) var activeNudgeComposer: GroupMember?
+    /// Mirror of the Live Activity phase so the in-app UI can render a
+    /// banner — without it the simulator buttons appear to do nothing
+    /// because the only visible side effect is on the lock screen.
+    private(set) var currentLiveActivityPhase: FeedingPhase?
 
     /// Quiet Mode swaps push notifications for ambient surfaces only.
     /// Persists across launches.
@@ -81,8 +85,12 @@ final class PetEventEngine {
     }
 
     /// Simulates the composer actually submitting the photo — pet gets fed.
+    /// If no active composer, fall back to "You" so the button always
+    /// produces a visible state change.
     func feedFromActiveNudge(caption: String = "the moment") {
-        guard let member = activeNudgeComposer else { return }
+        let member: GroupMember = activeNudgeComposer
+            ?? group.members.first(where: { $0.id == "m_you" })
+            ?? group.members[0]
         let event = FeedEvent(
             id: "evt_" + UUID().uuidString.prefix(6).lowercased(),
             petId: pet.id,
@@ -114,14 +122,19 @@ final class PetEventEngine {
             let content = ActivityContent(state: state, staleDate: nil)
             activeActivity = try Activity.request(
                 attributes: attrs, content: content, pushType: nil)
+            currentLiveActivityPhase = phase
         } catch {
             print("[Engine] activity request failed: \(error)")
+            // Surface the phase to the in-app banner anyway so the user
+            // gets visible feedback even if ActivityKit silently rejected.
+            currentLiveActivityPhase = phase
         }
     }
 
     private func endActivity() {
         ticker?.cancel()
         ticker = nil
+        currentLiveActivityPhase = nil
         guard let a = activeActivity else { return }
         Task {
             await a.end(a.content, dismissalPolicy: .immediate)

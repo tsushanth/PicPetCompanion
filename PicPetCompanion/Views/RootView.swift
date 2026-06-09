@@ -18,6 +18,9 @@ struct RootView: View {
         ScrollView {
             VStack(spacing: 16) {
                 demoIntroCard
+                if let phase = engine.currentLiveActivityPhase {
+                    liveActivityBanner(phase: phase)
+                }
                 petHero
                 quietModeCard
                 simulators
@@ -32,6 +35,56 @@ struct RootView: View {
         .onChange(of: quietMode) { _, newValue in
             engine.quietMode = newValue
         }
+    }
+
+    // MARK: - Live Activity banner (in-app mirror of lock-screen state)
+
+    @ViewBuilder
+    private func liveActivityBanner(phase: FeedingPhase) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 6) {
+                Circle()
+                    .fill(phase == .nudge ? Color.indigo : Color.red)
+                    .frame(width: 8, height: 8)
+                Text("Live Activity active")
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(.white.opacity(0.85))
+                Spacer()
+                Text(phase == .nudge ? "NUDGE" : "CRITICAL")
+                    .font(.caption2.weight(.heavy))
+                    .tracking(1.5)
+                    .foregroundStyle(phase == .nudge ? .indigo : .red)
+            }
+            switch phase {
+            case .nudge:
+                if let composer = engine.activeNudgeComposer {
+                    HStack(spacing: 6) {
+                        Text(composer.avatarEmoji).font(.title3)
+                        Text("\(composer.displayName) is about to feed \(engine.pet.name)")
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(.white)
+                    }
+                }
+                Text("Lock the phone to see this in the Dynamic Island.")
+                    .font(.caption)
+                    .foregroundStyle(.white.opacity(0.6))
+            case .critical:
+                HStack(spacing: 6) {
+                    Text(engine.pet.emoji).font(.title3)
+                    Text("\(engine.pet.name) is hungry · \(format(engine.pet.hoursUntilStarves))")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(.white)
+                }
+                Text("Same urgency as a push, no haptic guilt.")
+                    .font(.caption)
+                    .foregroundStyle(.white.opacity(0.6))
+            }
+        }
+        .padding(14)
+        .background(
+            (phase == .nudge ? Color.indigo : Color.red).opacity(0.18),
+            in: RoundedRectangle(cornerRadius: 14)
+        )
     }
 
     // MARK: - Demo intro

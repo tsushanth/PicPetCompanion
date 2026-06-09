@@ -1,5 +1,9 @@
 # PicPet Companion
 
+<p align="center">
+  <img src="docs/demo.gif" alt="PicPet Companion demo" width="280" />
+</p>
+
 A SwiftUI demo addressing the single most actionable App Store review of
 [PicPet (a16z Speedrun SR006)](https://apps.apple.com/us/app/picpet/id6742077014) —
 **"notifications too emotionally manipulative"** — by replacing the loud
